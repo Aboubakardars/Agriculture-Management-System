@@ -3,7 +3,7 @@
 
 A simple Java-based project developed as part of our BS Computer Science semester project.
 
-## Project Members
+## Project Members.
 
 1. Abou Bakar (2k26/CSM/11)
 2. Sajid Ali (2k26/CSM/106)
